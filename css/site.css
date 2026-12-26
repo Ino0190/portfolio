@@ -5,7 +5,7 @@
    ・トップの写真は青1色、作品ページの写真はカラー
    ・線・枠・影・丸角は使わない。まとまりは余白で分ける
    ・本文は14px未満にしない
-   ・このファイルを直したら、全ページの site.css?v=4 の数字を1つ上げる（古い見た目が残るのを防ぐ）
+   ・このファイルを直したら、全ページの site.css?v=5 の数字を1つ上げる（古い見た目が残るのを防ぐ）
    ══════════════════════════════════════ */
 
 :root {
@@ -107,8 +107,9 @@ a.site-name { text-decoration: none; }
 /* 最初の話 → 本当の課題 → 要件 */
 .shift {
   margin: 0; padding-bottom: var(--part);
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr); gap: 20px var(--gap);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px var(--gap);
 }
+.shift > :last-child { grid-column: span 2; }
 .shift dt { margin-bottom: 4px; }
 .shift dd { font-weight: 500; max-width: 28em; }
 
@@ -165,6 +166,7 @@ figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
   .part-body { grid-column: 1; }
   .part { row-gap: 14px; }
   .shift { grid-template-columns: minmax(0, 1fr); }
+  .shift > :last-child { grid-column: auto; }
   .wide { margin-top: 12px; }
   .pair.text { grid-template-columns: 1fr; gap: 18px; }
   .steps.with-image > li { grid-template-columns: 28px 1fr; row-gap: 8px; }
