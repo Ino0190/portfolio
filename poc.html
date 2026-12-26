@@ -3,211 +3,165 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/case.css">
+  <title>生産現場の課題解決 PoC → 外販展開 — Inouchi Ikuo</title>
   <meta name="description" content="工場のラインにカメラを置いて不良の原因を見つけ、そのカメラの取り組みが360度ライブ配信キットの外販につながった。">
   <meta property="og:title" content="生産現場の課題解決 PoC → 外販展開 — Inouchi Ikuo">
   <meta property="og:description" content="工場のラインにカメラを置いて不良の原因を見つけ、そのカメラの取り組みが360度ライブ配信キットの外販につながった。">
   <meta property="og:type" content="website">
-  <title>生産現場の課題解決 PoC → 外販展開 — Inouchi Ikuo</title>
+  <meta property="og:url" content="https://ino0190.github.io/portfolio/poc.html">
+  <meta property="og:image" content="https://ino0190.github.io/portfolio/images/poc-thumb.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-<body class="tone-poc">
+<body class="page">
 
-  <nav>
-    <a class="nav-logo" href="index.html">Inouchi Ikuo</a>
-    <a class="nav-back" href="index.html">← Back to Portfolio</a>
-  </nav>
+<header class="site-header">
+  <a class="site-name" href="index.html">Inouchi Ikuo</a>
+  <a class="to-list" href="index.html#work">仕事の一覧</a>
+</header>
 
-  <main>
+<main>
 
-  <div class="case-hero-section">
-  <div class="case-hero">
-    <p class="case-eyebrow">Selected Work — 02</p>
-    <h1 class="case-title">生産現場の課題解決<br>PoC → 外販展開</h1>
-    <p class="case-subtitle">「なぜ不良品が出るのかわからない」という工場で、ラインにカメラを置いて待ち、不良の原因を映像で見つけた。このカメラの取り組みが、360度ライブ配信キット RDK の外販につながった。</p>
-    <dl class="case-meta">
-      <div class="case-meta-item">
-        <dt>Period</dt>
-        <dd>2014 – 2019</dd>
+  <section class="lead">
+    <div>
+      <h1>同じように作っているのに、なぜ不良品が出るのか。</h1>
+      <p class="lead-name">生産現場の課題解決 PoC → 外販展開</p>
+      <p>「なぜ不良品が出るのかわからない」という工場で、ラインにカメラを置いて待ち、不良の原因を映像で見つけた。このカメラの取り組みが、360度ライブ配信キット RDK の外販につながった。</p>
+      <dl class="facts">
+        <div><dt>期間</dt><dd>2014 – 2019</dd></div>
+        <div><dt>役割</dt><dd>Program Lead / UX Design</dd></div>
+        <div><dt>領域</dt><dd>PoC Design · Research · Product</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <img src="images/poc-thumb.jpg" width="600" height="400" alt="ヘルメットに小型のディスプレイを取り付けて着けた人">
+    </figure>
+  </section>
+
+  <section class="part">
+    <div class="part-body">
+      <p>社内の生産部門・工場では、不良率の改善に日々取り組んでいた。バーコードによる履歴管理や工員への教育を徹底しても不良はなかなか減らず、現場は疲れていた。特に新製品の生産立ち上げ期に不良が多発し、品質が安定するまで常に神経を遣う状態が続いていた。</p>
+      <p>人の目と記録では、流れていく製品のすべての工程を追いきれなかった。</p>
+    </div>
+  </section>
+
+  <section class="part">
+    <div class="part-head">
+      <h2>「今の課題は何ですか」と聞いても、答えは返ってこない。</h2>
+    </div>
+    <div class="part-body">
+      <p>工場では常に何かが起きている。だから生産本部の担当者に「今の課題は何ですか」と聞いても、答えられない。課題は多すぎて、言葉にならない。そこで聞くのをやめ、彼らの仕事を観察することにした。気になった場面をメモしていき、いくつかの課題候補を並べた。</p>
+      <p>そのうちの一つが、深圳工場の夜勤の時間帯、日本人社員がいないときに不良品が出やすい、ということだった。夜勤の間に何かが起きていることは現場も分かっていた。ただ、確かめる手立てが無かった。</p>
+      <p>そこで一部の生産ラインに複数のカメラを置き、常時録画してみた。何日か経って同じ不良が出たとき、その録画を巻き戻した。ローラー部品の取り付け位置が、微妙にズレていた。</p>
+      <div class="pair text">
+      <div><h3>聞いて分かったこと</h3>
+      <p>現場は「夜勤に何かが起きている」までは知っていた。ただ、それ以上は聞いても出てこない。</p>
       </div>
-      <div class="case-meta-item">
-        <dt>Role</dt>
-        <dd>Program Lead / UX Design</dd>
+      <div><h3>置いて分かったこと</h3>
+      <p>一部のラインにカメラを置いて待つ。同じ不良が出た日の映像を見て、初めて原因の場所が分かった。</p>
       </div>
-      <div class="case-meta-item">
-        <dt>Domain</dt>
-        <dd>PoC Design · Research · Product</dd>
-      </div>
-    </dl>
-  </div>
-  </div>
-
-  <div class="case-body">
-
-    <p class="section-label">The Problem</p>
-    <h2>同じように作っているのに、なぜ不良品が出るのか。</h2>
-    <p>
-      社内の生産部門・工場では、不良率の改善に日々取り組んでいた。バーコードによる履歴管理や工員への教育を徹底しても不良はなかなか減らず、現場は疲れていた。特に新製品の生産立ち上げ期に不良が多発し、品質が安定するまで常に神経を遣う状態が続いていた。
-    </p>
-    <p>
-      人の目と記録では、流れていく製品のすべての工程を追いきれなかった。
-    </p>
-
-    <hr class="divider">
-
-    <p class="section-label">How We Found It</p>
-    <h2>「今の課題は何ですか」と聞いても、答えは返ってこない。</h2>
-    <p>
-      工場では常に何かが起きている。だから生産本部の担当者に「今の課題は何ですか」と聞いても、答えられない。課題は多すぎて、言葉にならない。そこで聞くのをやめ、彼らの仕事を観察することにした。気になった場面をメモしていき、いくつかの課題候補を並べた。
-    </p>
-    <p>
-      そのうちの一つが、深圳工場の夜勤の時間帯、日本人社員がいないときに不良品が出やすい、ということだった。夜勤の間に何かが起きていることは現場も分かっていた。ただ、確かめる手立てが無かった。
-    </p>
-    <p>
-      そこで一部の生産ラインに複数のカメラを置き、常時録画してみた。何日か経って同じ不良が出たとき、その録画を巻き戻した。ローラー部品の取り付け位置が、微妙にズレていた。
-    </p>
-
-    <div class="insight-grid">
-      <div class="insight-item">
-        <div class="insight-label">聞いて分かったこと</div>
-        <p class="insight-text">現場は「夜勤に何かが起きている」までは知っていた。ただ、それ以上は聞いても出てこない。</p>
-      </div>
-      <div class="insight-item">
-        <div class="insight-label">置いて分かったこと</div>
-        <p class="insight-text">一部のラインにカメラを置いて待つ。同じ不良が出た日の映像を見て、初めて原因の場所が分かった。</p>
       </div>
     </div>
+  </section>
 
-    <hr class="divider">
-
-    <p class="section-label">The Solution — All Line Recognizer</p>
-    <h2>生産ラインの「全工程」を、カメラで記録する。</h2>
-    <p>
-      開発したのは「オールラインレコグナイザー（ALR）」。生産ラインの上部に複数のカメラを設置し、流れていく製品がどのように組み立てられていくかをすべて記録するシステム。
-    </p>
-    <p>
-      いつもと違う動きや操作があると、その時刻の映像に自動で印を付ける。あとで見る映像を絞れるので、「何か起きたかもしれない」場面を見落とさず、原因を探す時間が短くなった。
-    </p>
-
-    <div class="insight-grid">
-      <div class="insight-item">
-        <div class="insight-label">これまで</div>
-        <p class="insight-text">全部の工程を人の目で追うことはできない。録画しても、長い映像から問題の場所を探すのに時間がかかる。</p>
-      </div>
-      <div class="insight-item">
-        <div class="insight-label">ALRでしたこと</div>
-        <p class="insight-text">全工程を複数のカメラで録り、いつもと違う動きに自動で印を付ける。見る映像をすぐ絞れる。</p>
-      </div>
+  <section class="part">
+    <div class="part-head">
+      <h2>生産ラインの「全工程」を、カメラで記録する。</h2>
+      <p class="part-name">All Line Recognizer</p>
     </div>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/jiko/ALR004.png" alt="生産ライン俯瞰図">
-      <div class="case-photo-caption">ラインの上にカメラを置き、工程全体を上から見る（初期の構想スケッチ）</div>
-    </div>
-
-    <div class="pullquote">
+    <div class="part-body">
+      <p>開発したのは「オールラインレコグナイザー（ALR）」。生産ラインの上部に複数のカメラを設置し、流れていく製品がどのように組み立てられていくかをすべて記録するシステム。</p>
+      <p>いつもと違う動きや操作があると、その時刻の映像に自動で印を付ける。あとで見る映像を絞れるので、「何か起きたかもしれない」場面を見落とさず、原因を探す時間が短くなった。</p>
+      <div class="pair text">
+      <div><h3>これまで</h3>
+      <p>全部の工程を人の目で追うことはできない。録画しても、長い映像から問題の場所を探すのに時間がかかる。</p>
+      </div>
+      <div><h3>ALRでしたこと</h3>
+      <p>全工程を複数のカメラで録り、いつもと違う動きに自動で印を付ける。見る映像をすぐ絞れる。</p>
+      </div>
+      </div>
+      <figure><img loading="lazy" src="images/jiko/ALR004.png" alt="生産ライン俯瞰図"><figcaption>ラインの上にカメラを置き、工程全体を上から見る（初期の構想スケッチ）</figcaption></figure>
       <p>「聞いて出てこないものは、カメラを置いて待つことにした。」</p>
     </div>
+  </section>
 
-    <hr class="divider">
-
-    <p class="section-label">Expansion — RICOH R Development Kit</p>
-    <h2>工場で使ったカメラを、社外に売る。</h2>
-    <p>
-      PoCでカメラを使い込んだ経験が、別の製品につながった。業務用途に向けて市販のTHETAを改造した「RICOH R Development Kit（RDK）」で、360度映像を24時間ライブ配信できるカメラキットとして実験的に発売した。
-    </p>
-    <p>
-      展示会でデモをしたほか、ベンチャー企業数社と一緒に、DJイベントやプロレスを360度でライブ配信した。見る人が自分で向きを変えながら見られる配信として、海外のメディアにも何度か取り上げられた。
-    </p>
-
-    <div class="product-block">
-      <img loading="lazy" src="images/jiko/RDK000.png" alt="RICOH R Development Kit">
-      <div>
-        <div class="product-name">RICOH R Development Kit</div>
-        <p class="product-desc">THETAを業務用に改造した、360度ライブ配信のカメラキット。24時間続けて配信でき、モバイル回線でも流せる。</p>
+  <section class="part">
+    <div class="part-head">
+      <h2>工場で使ったカメラを、社外に売る。</h2>
+      <p class="part-name">RICOH R Development Kit</p>
+    </div>
+    <div class="part-body">
+      <p>PoCでカメラを使い込んだ経験が、別の製品につながった。業務用途に向けて市販のTHETAを改造した「RICOH R Development Kit（RDK）」で、360度映像を24時間ライブ配信できるカメラキットとして実験的に発売した。</p>
+      <p>展示会でデモをしたほか、ベンチャー企業数社と一緒に、DJイベントやプロレスを360度でライブ配信した。見る人が自分で向きを変えながら見られる配信として、海外のメディアにも何度か取り上げられた。</p>
+      <div><h3 class="small-head">RICOH R Development Kit</h3>
+      <p>THETAを業務用に改造した、360度ライブ配信のカメラキット。24時間続けて配信でき、モバイル回線でも流せる。</p>
+      </div>
+      <figure><img loading="lazy" src="images/jiko/Demo004.png" alt="RDK モバイルライブ配信デモ"><figcaption>スマートフォン経由で、YouTubeに360度のライブ配信をしたデモ</figcaption></figure>
+      <figure><img loading="lazy" src="images/jiko/RDK003.jpg" alt="DJイベントでの360度ライブ配信"><figcaption>DJイベントを360度でライブ配信した。ベンチャー企業と一緒に行った</figcaption></figure>
+      <div class="pair">
+      <figure><img loading="lazy" src="images/jiko/RDK004.jpg" alt="展示会でのメディア取材"><figcaption>海外の展示会でのデモ。メディアの取材を受けた</figcaption></figure>
+      <figure><img loading="lazy" src="images/jiko/RDK005.jpg" alt="RDKデモの様子"><figcaption>展示会でRDKのデモをする井内</figcaption></figure>
       </div>
     </div>
+  </section>
 
-    <div class="case-photo">
-      <img loading="lazy" src="images/jiko/Demo004.png" alt="RDK モバイルライブ配信デモ">
-      <div class="case-photo-caption">スマートフォン経由で、YouTubeに360度のライブ配信をしたデモ</div>
+  <section class="part">
+    <div class="part-head">
+      <h2>遠隔地から、現物を3Dで見る。</h2>
+      <p class="part-name">現物スキャナー</p>
     </div>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/jiko/RDK003.jpg" alt="DJイベントでの360度ライブ配信">
-      <div class="case-photo-caption">DJイベントを360度でライブ配信した。ベンチャー企業と一緒に行った</div>
-    </div>
-
-    <div class="screen-grid">
-      <div class="screen-item">
-        <img loading="lazy" src="images/jiko/RDK004.jpg" alt="展示会でのメディア取材">
-        <div class="screen-caption">海外の展示会でのデモ。メディアの取材を受けた</div>
-      </div>
-      <div class="screen-item">
-        <img loading="lazy" src="images/jiko/RDK005.jpg" alt="RDKデモの様子">
-        <div class="screen-caption">展示会でRDKのデモをする井内</div>
+    <div class="part-body">
+      <p>生産現場には、もう一つ困りごとがあった。「現物を手元に持ち込まなくても確認できないか」。部品の不具合や製品の状態を離れた所にいる専門家に見てもらうには、これまでは現物を送るか、現地へ行くしかなかった。</p>
+      <p>そこで考えたのが、現場で現物をスキャンして3Dで送る、手で持つ機器。ピストル型の持ち手に、取り外せるペン型のカメラを付け、入り組んだ所でも撮れるようにした。レーザー距離計とセンサー、照明を入れ、暗い所や狭い所でも物の位置と形を測れる。今でいうデジタルツインを、現場で作ろうとした構想だった。</p>
+      <div class="pair">
+      <figure><img loading="lazy" src="images/jiko/scanner_cg1.jpg" alt="現物スキャナー CGパース"><figcaption>ピストル型スキャナーの完成イメージ（CG）</figcaption></figure>
+      <figure><img loading="lazy" src="images/jiko/scanner_cg2.jpg" alt="スキャナー 充電クレードル"><figcaption>充電台付き。置くだけで充電でき、USBにもつなげる</figcaption></figure>
       </div>
     </div>
+  </section>
 
-    <hr class="divider">
-
-    <p class="section-label">Concept PoC — 現物スキャナー</p>
-    <h2>遠隔地から、現物を3Dで見る。</h2>
-    <p>
-      生産現場には、もう一つ困りごとがあった。「現物を手元に持ち込まなくても確認できないか」。部品の不具合や製品の状態を離れた所にいる専門家に見てもらうには、これまでは現物を送るか、現地へ行くしかなかった。
-    </p>
-    <p>
-      そこで考えたのが、現場で現物をスキャンして3Dで送る、手で持つ機器。ピストル型の持ち手に、取り外せるペン型のカメラを付け、入り組んだ所でも撮れるようにした。レーザー距離計とセンサー、照明を入れ、暗い所や狭い所でも物の位置と形を測れる。今でいうデジタルツインを、現場で作ろうとした構想だった。
-    </p>
-
-    <div class="screen-grid">
-      <div class="screen-item">
-        <img loading="lazy" src="images/jiko/scanner_cg1.jpg" alt="現物スキャナー CGパース">
-        <div class="screen-caption">ピストル型スキャナーの完成イメージ（CG）</div>
-      </div>
-      <div class="screen-item">
-        <img loading="lazy" src="images/jiko/scanner_cg2.jpg" alt="スキャナー 充電クレードル">
-        <div class="screen-caption">充電台付き。置くだけで充電でき、USBにもつなげる</div>
-      </div>
+  <section class="part">
+    <div class="part-head">
+      <h2>社内の困りごとから、外に売る製品へ。</h2>
     </div>
-
-    <hr class="divider">
-
-    <p class="section-label">What This Showed</p>
-    <h2>社内の困りごとから、外に売る製品へ。</h2>
-    <p>
-      社内の困りごとから始めたPoCが、外に売る製品になった。現場を観察して問題を見つけ、社内で技術を試し、外に売る形を考える。この順番は、いまのAdvisoryの仕事でもそのまま使っている。
-    </p>
-
-    <p class="section-label section-label-spaced">Connected Projects</p>
-    <div class="connected">
-      <div class="connected-item">
-        <a href="tsukuroom.html">
-          <div class="connected-num">→ Selected Work 04</div>
-          <div class="connected-name">つくる〜む</div>
-          <div class="connected-desc">現場で課題を見つけて試作する進め方を、社内のFABスペースでも続けた。</div>
-          <div class="connected-arrow">↗</div>
-        </a>
-      </div>
-      <div class="connected-item">
-        <a href="tribus.html">
-          <div class="connected-num">→ Selected Work 03</div>
-          <div class="connected-name">TRIBUS</div>
-          <div class="connected-desc">PoCを事業にするまでにつまずいた所を、社内起業制度をつくるときに使った。</div>
-          <div class="connected-arrow">↗</div>
-        </a>
-      </div>
+    <div class="part-body">
+      <p>社内の困りごとから始めたPoCが、外に売る製品になった。現場を観察して問題を見つけ、社内で技術を試し、外に売る形を考える。この順番は、いまのAdvisoryの仕事でもそのまま使っている。</p>
     </div>
+  </section>
 
-  </div>
+  <section class="part">
+    <div class="part-head">
+      <h2>つながる仕事</h2>
+    </div>
+    <div class="part-body">
+      <ul class="points">
+      <li><a href="tsukuroom.html">つくる〜む</a><p>現場で課題を見つけて試作する進め方を、社内のFABスペースでも続けた。</p>
+      </li>
+      <li><a href="tribus.html">TRIBUS</a><p>PoCを事業にするまでにつまずいた所を、社内起業制度をつくるときに使った。</p>
+      </li>
+      </ul>
+    </div>
+  </section>
 
-  </main>
+  <section class="part" aria-label="次の仕事">
+    <div class="part-head">
+      <h2>次の仕事</h2>
+      <p class="part-name"><a href="index.html#work">仕事の一覧へ</a></p>
+    </div>
+    <div class="part-body narrow">
+      <a class="card" href="tribus.html">
+        <span class="ink"><img src="images/thumbs/tribus.jpg" width="840" height="560" alt="TRIBUS 統合ピッチの会場。スクリーンに向かう聴衆" loading="lazy"></span>
+        <span class="q">「うちの社員は、自発性が弱い」</span>
+        <span class="n">社内起業制度 TRIBUS</span>
+      </a>
+    </div>
+  </section>
 
-  <div class="back-section">
-    <a class="back-link" href="index.html">← Selected Work に戻る</a>
-    <a class="back-project" href="tribus.html">Next: 社内起業制度で、挑戦する文化をトップダウンでつくる →</a>
-  </div>
+</main>
 
 </body>
 </html>

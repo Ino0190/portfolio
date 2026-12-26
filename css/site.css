@@ -1,0 +1,164 @@
+/* ══════════════════════════════════════
+   サイト共通（2026-12 作り替え）
+   決まり
+   ・色は青インク1色。スケッチの線の色から取っている
+   ・トップの写真は青1色、作品ページの写真はカラー
+   ・線・枠・影・丸角は使わない。まとまりは余白で分ける
+   ・本文は14px未満にしない
+   ══════════════════════════════════════ */
+
+:root {
+  --ink: #2b2d84;
+  --ink-hover: #6163c4;
+  --side: clamp(20px, 3.4vw, 48px);   /* 左右の余白 */
+  --gap: clamp(16px, 1.7vw, 24px);    /* 列の間 */
+  --part: clamp(64px, 7vw, 104px);    /* 章の間 */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 var(--side);
+  background: #fff; color: var(--ink);
+  font-family: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", sans-serif;
+  font-size: clamp(14px, 1.05vw, 15px); font-weight: 400; line-height: 1.8;
+  font-feature-settings: "palt"; word-break: auto-phrase; overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img, video { display: block; width: 100%; height: auto; }
+strong { font-weight: 500; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .35em; }
+a:hover { color: var(--ink-hover); }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+::selection { background: var(--ink); color: #fff; }
+
+h1 {
+  font-size: clamp(24px, 2.5vw, 36px); font-weight: 500; line-height: 1.5;
+  text-wrap: balance;
+}
+h1 span { display: inline-block; }
+
+/* ── 上の帯 ── */
+.site-header {
+  padding: 24px 0; display: flex; flex-wrap: wrap; gap: 0 16px;
+}
+.site-name { font-weight: 500; }
+a.site-name { text-decoration: none; }
+.site-header .to-list { margin-left: auto; }
+
+/* ── 冒頭（左に文、右に絵） ── */
+.lead {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center;
+  gap: 28px var(--gap);
+  padding: clamp(24px, 2vw, 32px) 0 clamp(56px, 6vw, 88px);
+}
+.lead h1 + p { margin-top: clamp(14px, 1.5vw, 22px); }
+.lead p { max-width: 30em; }
+.lead-sketch { width: 72%; max-width: 460px; }
+
+/* ── 青1色の写真 ── */
+.ink { display: block; position: relative; }
+.ink img { filter: grayscale(1) contrast(1.15); }
+.ink::after {
+  content: ""; position: absolute; inset: 0;
+  background: var(--ink); mix-blend-mode: screen;
+}
+.portrait { width: 140px; }
+.portrait img { aspect-ratio: 1; object-fit: cover; object-position: top; filter: grayscale(1) contrast(1.35) brightness(1.08); }
+.portrait-large { width: 100%; max-width: 420px; }
+
+/* ── 仕事の一覧 ── */
+.works {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(max(128px, 21%), 1fr));
+  gap: clamp(32px, 3.4vw, 48px) var(--gap);
+}
+.card { display: block; text-decoration: none; line-height: 1.6; }
+.card img { aspect-ratio: 3 / 2; object-fit: cover; }
+.card .q { display: block; margin-top: 12px; font-weight: 500; text-wrap: balance; }
+.card .n { display: block; margin-top: 2px; }
+
+/* ── 下の帯 ── */
+.site-footer {
+  padding: var(--part) 0 48px;
+  display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 28px var(--gap);
+}
+.site-footer.flush { padding-top: 0; }
+.site-footer p { max-width: 30em; }
+.links { display: flex; flex-wrap: wrap; gap: 0 clamp(18px, 2vw, 28px); margin-top: 12px; line-height: 44px; }
+.links .mail { font-weight: 500; }
+
+/* ══════════════════════════════════════
+   作品ページ・経歴ページ
+   左に章の見出し、右に本文と写真
+   ══════════════════════════════════════ */
+.page { font-size: clamp(15px, 1.1vw, 16px); line-height: 1.9; }
+
+.lead-name { font-weight: 500; }
+.page .lead h1 + .lead-name { margin-top: 10px; }
+.page .lead .lead-name + p { margin-top: clamp(14px, 1.5vw, 22px); }
+.facts { margin-top: 24px; display: grid; grid-template-columns: max-content 1fr; gap: 2px 20px; }
+.facts > div { display: contents; }
+
+.part {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px var(--gap);
+  padding-bottom: var(--part);
+}
+.part-head { max-width: 26em; }
+.part-body { grid-column: 2; min-width: 0; }
+h2 {
+  font-size: clamp(18px, 1.4vw, 20px); font-weight: 500; line-height: 1.6; text-wrap: balance;
+  margin-top: -.25em;
+}
+h2[id] { scroll-margin-top: 24px; }
+.part-name { margin-top: 4px; }
+
+.part-body > * + * { margin-top: 1.2em; }
+.part-body > figure, .part-body > .pair, .part-body > .steps, .part-body > .points, .part-body > .numbers { margin-top: 32px; }
+.part-body > :first-child:first-child { margin-top: 0; }
+.part-body > figure + *, .part-body > .pair + *, .part-body > .steps + *, .part-body > .points + *, .part-body > .numbers + * { margin-top: 32px; }
+
+figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
+.narrow { max-width: 420px; }
+.wide { grid-column: 1 / -1; margin-top: 16px; }
+
+/* 2つ並べるもの（比べる文・画面の写真） */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px var(--gap); }
+.pair h3, .steps h3, .points h3, .small-head { font-size: inherit; font-weight: 500; line-height: 1.7; }
+
+/* 順番のあるもの（番号付き） */
+.steps { counter-reset: step; display: grid; gap: 24px; }
+.steps > li { counter-increment: step; display: grid; grid-template-columns: 28px 1fr; }
+.steps > li::before { content: counter(step); }
+.steps.with-image > li { grid-template-columns: 28px 150px 1fr; column-gap: 0; }
+.steps.with-image img { width: 130px; height: 87px; object-fit: cover; }
+
+/* 順番のないもの */
+.points { display: grid; gap: 20px; }
+
+/* 数字 */
+.numbers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); line-height: 1.6; }
+.numbers dt { order: 2; }
+.numbers > div { display: flex; flex-direction: column; }
+.numbers dd { font-size: clamp(24px, 2.5vw, 36px); font-weight: 500; line-height: 1.4; }
+
+/* 年表 */
+.years { display: grid; gap: 20px; }
+.years > li { display: grid; grid-template-columns: 64px 1fr; }
+
+/* ── スマホ ── */
+@media (max-width: 700px) {
+  .lead, .part, .site-footer { grid-template-columns: minmax(0, 1fr); }
+  .part-body { grid-column: 1; }
+  .part { row-gap: 14px; }
+  .wide { margin-top: 12px; }
+  .pair.text { grid-template-columns: 1fr; gap: 18px; }
+  .steps.with-image > li { grid-template-columns: 28px 1fr; row-gap: 8px; }
+  .steps.with-image img { width: 150px; height: 100px; }
+  .steps.with-image > li > div { grid-column: 2; }
+  .numbers { grid-template-columns: 1fr; gap: 12px; }
+  .numbers > div { display: grid; grid-template-columns: 104px 1fr; align-items: baseline; }
+  .numbers br { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

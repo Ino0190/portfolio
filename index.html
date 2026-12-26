@@ -4,428 +4,108 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Inouchi Ikuo — Business Designer</title>
-  <meta name="description" content="Business Designer & Design Consultant. 何かを変えるべきだが、それが何かわからない。そんな相談から、現場を探索して解くべき問いを見つけ、試作しながら確かめ、次の一歩まで一緒に形にしていきます。">
+  <meta name="description" content="何かを変えるべきだが、それが何かわからない。そんな相談から、現場で解くべき問いを見つけ、試作しながら確かめ、一緒に形にしていきます。">
   <meta property="og:title" content="Inouchi Ikuo — Business Designer">
-  <meta property="og:description" content="何かを変えるべきだが、それが何かわからない。そんな相談から、現場を探索して解くべき問いを見つけ、試作しながら確かめ、次の一歩まで一緒に形にしていきます。">
+  <meta property="og:description" content="何かを変えるべきだが、それが何かわからない。そんな相談から、現場で解くべき問いを見つけ、試作しながら確かめ、一緒に形にしていきます。">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/index.css">
+  <meta property="og:url" content="https://ino0190.github.io/portfolio/">
+  <meta property="og:image" content="https://ino0190.github.io/portfolio/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
-  <!-- Cursor -->
-  <div id="cursor-dot"></div>
-  <div id="cursor-ring"></div>
+<header class="site-header">
+  <span class="site-name">Inouchi Ikuo</span>
+  <span>Business Designer</span>
+</header>
 
-  <!-- Nav -->
-  <nav>
-    <div class="logo">Inouchi Ikuo</div>
-    <div class="nav-right">
-      <ul class="nav-links" style="list-style:none;display:flex;gap:28px;">
-        <li><a class="nav-link" href="#approach">Approach</a></li>
-        <li><a class="nav-link" href="#work">Work</a></li>
-        <li><a class="nav-link" href="#about-skills">About</a></li>
-        <li><a class="nav-link" href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+<main>
 
-  <main>
-
-  <!-- ─── Hero ─── -->
-  <section id="hero">
-    <div class="hero-body">
-      <p class="hero-eyebrow">Business Designer &amp; Design Consultant</p>
-      <h1 class="hero-name">
-        <em>Design</em><br>
-        as a tool<br>
-        for change.
-      </h1>
-      <p class="hero-desc">
-        何かを変えるべきだが、それが何かわからない。<br>
-        そんな相談から、現場を探索して解くべき問いを見つけ、試作しながら確かめ、次の一歩まで一緒に形にしていきます。
-      </p>
-    </div>
-    <div class="hero-memo-col">
-      <textarea class="hero-memo" placeholder=""></textarea>
-    </div>
-
-    <!-- 2026-10-21 写真3枚と付箋を1つの箱にまとめ、画面が狭いときは箱ごと縮めて本文に重ならないようにする -->
-    <div class="hero-collage">
-    <figure class="hero-photo">
-      <img src="images/jiko/23167550_1648683095188082_2369378475644591142_n.jpg" width="960" height="959" alt="3Dプリンタで作った試作品をのぞき込む子ども">
-      <figcaption>試作品を手渡して、使ってもらう</figcaption>
-    </figure>
-    <figure class="hero-photo hero-photo-sub hero-sub-robot">
-      <div class="robot-frame"><video src="images/making/robot-walk.mp4" poster="images/making/robot-walk.jpg" autoplay muted loop playsinline preload="metadata" aria-label="CadKitで組んだブリキのロボが歩く様子"></video></div>
-      <figcaption>CadKit で組んだロボを歩かせる</figcaption>
-    </figure>
-    <figure class="hero-photo hero-photo-sub hero-sub-prop">
-      <img src="images/hero-propeller.jpg" width="600" height="400" alt="3Dプリンタで作ったプロペラ付きの試作">
-      <figcaption>3Dプリンタで作った試作</figcaption>
-    </figure>
-
-    <div class="postit-wrap" id="postit-1" style="top: 190px; right: 40px;">
-      <div class="postit">
-        <strong>News</strong>
-        26年度から多摩美術大学にて<br>UI/UXについての<br>非常勤講師を開始
-      </div>
-    </div>
-
-    <div class="postit-wrap" id="postit-2" style="top: 350px; right: 60px;">
-      <div class="postit postit-2" style="font-variant-numeric: tabular-nums;">
-        <strong>Today</strong>
-        <div id="postit-date" style="margin-top:4px; font-size:.95em; letter-spacing:.03em;"></div>
-      </div>
-    </div>
-    </div>
-
-    <button id="postit-toggle">Post-it ✕</button>
-  </section>
-
-
-  <!-- ─── Approach ─── -->
-  <section id="approach" class="section-wrap">
-    <div class="section-header">
-      <span class="section-num">01</span>
-      <span class="section-title">Approach</span>
-    </div>
-    <p class="work-statement"><em>探して、</em>作って確かめて、次の手を考える。</p>
-    <p class="work-statement-desc">3つは行き来しながら進めます。作ってみて新しい疑問が出てくれば、また探しに戻ります。</p>
-    <ol class="approach-list">
-      <li class="reveal">
-        <figure class="approach-media">
-          <img src="images/advisory/genba001.jpg" width="452" height="262" alt="生産ラインで作業する人たち">
-          <figcaption>工場のラインを見に行く</figcaption>
-        </figure>
-        <span class="approach-num">Explore</span>
-        <h3 class="approach-name">探す</h3>
-        <p class="approach-desc">現場で人の動きを観察し、何を解くかを見つける。本人にとって普通のことは課題として語られないので、工場にも車の中にも教室にも、見に行く。</p>
-        <a class="approach-link" href="truth.html">ユーザーは、本当のことを言えない <span>→</span></a>
-      </li>
-      <li class="reveal reveal-delay-1">
-        <figure class="approach-media">
-          <video src="images/making/airport-bhs.mp4" poster="images/making/airport-bhs.jpg" autoplay muted loop playsinline preload="metadata" aria-label="架空の空港で、預けた手荷物が検査と仕分けを通ってエプロンへ流れる様子"></video>
-          <figcaption>架空の空港の手荷物の流れを、CadKit で組んで動かす</figcaption>
-        </figure>
-        <span class="approach-num">Experiment</span>
-        <h3 class="approach-name">作って確かめる</h3>
-        <p class="approach-desc">考えたことは、まず動く形にして使ってみる。使ってみると、次の課題やニーズが見つかって、また直せる。新しいアイデアを考えるときは、これが役に立つと思っている。</p>
-        <a class="approach-link" href="making.html#work05">仕事で足りない道具を、AIと作る <span>→</span></a>
-      </li>
-      <li class="reveal reveal-delay-2">
-        <figure class="approach-media">
-          <img src="images/next-move.jpg" width="1000" height="750" alt="白い初期の試作と、灰色の次の試作。頭に着けるカメラ付きの機器が2台並んでいる">
-          <figcaption>前の試作と次の試作を並べて、何を変えるか決める</figcaption>
-        </figure>
-        <span class="approach-num">Next Move</span>
-        <h3 class="approach-name">次の手を考える</h3>
-        <p class="approach-desc">確かめて分かったことから、続けるか、変えるか、やめるかを一緒に決める。人や組織が引き継いで動けるように、制度や場をつくることもある。</p>
-      </li>
-    </ol>
-  </section>
-
-  <!-- ─── Work ─── -->
-  <section id="work" class="section-wrap">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <span class="section-title">Selected Work</span>
-    </div>
-    <p class="work-statement">現場で見たことから事業と文化をつくってきた。</p>
-    <p class="work-statement-desc">プロダクトのUIから、新規事業、社内の制度と場づくりへと、関わる範囲を広げてきた。どの仕事も、現場を見に行くところから始めている。</p>
-
-    <table class="projects-table">
-      <tbody>
-
-        <tr class="tr-group"><td colspan="6"><span>何を解くかを見つける</span></td></tr>
-
-        <tr data-href="advisory.html" tabindex="0" role="link">
-          <td class="td-num">01</td>
-          <td class="td-thumb"><img loading="lazy" src="images/advisory-thumb.jpg" width="600" height="400" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">新規事業・DX検討を Advisory としてリード</span>
-            <span class="td-desc">仕事が単発で終わる住宅メンテナンス会社で、「一度は家に入れてもらえている」という強みを見つけ、家の相談をいつでも受けるサブスクの検討へ進んだ。経営層と一緒に、調査から事業提案まで進めている。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>Advisory</span>
-            <span>Innovation</span>
-          </div></td>
-          <td class="td-year">2022–Now</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr data-href="poc.html" tabindex="0" role="link">
-          <td class="td-num">02</td>
-          <td class="td-thumb"><img loading="lazy" src="images/poc-thumb.jpg" width="600" height="400" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">生産現場の課題解決 PoC → 外販展開</span>
-            <span class="td-desc">「課題は何ですか」と聞いても答えが出ない工場で、ラインにカメラを置いて待ち、不良の原因を映像で見つけた。このカメラの取り組みが、360度ライブ配信キット RDK の外販につながった。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>PoC Design</span>
-            <span>Research</span>
-          </div></td>
-          <td class="td-year">2014–2019</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr class="tr-group"><td colspan="6"><span>挑戦が生まれる場をつくる</span></td></tr>
-
-        <tr data-href="tribus.html" tabindex="0" role="link">
-          <td class="td-num">03</td>
-          <td class="td-thumb"><img loading="lazy" src="images/tribus-thumb.jpg" width="600" height="400" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">社内起業制度で、挑戦する文化をトップダウンでつくる</span>
-            <span class="td-desc">「社員の自発性が弱い」と言う経営層に「止めているのは現場の部課長です」と返して生まれた、社長直轄の制度。初年度120件超の応募、うち1件は数億円規模へ。反対していた部課長が、3年目には応援する側に変わった。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>Culture Design</span>
-            <span>Innovation</span>
-          </div></td>
-          <td class="td-year">2019–2022</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr data-href="tsukuroom.html" tabindex="0" role="link">
-          <td class="td-num">04</td>
-          <td class="td-thumb"><img loading="lazy" src="images/tsukuroom-thumb.jpg" width="900" height="675" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">企業内FABスペースで、挑戦する文化をボトムアップでつくる</span>
-            <span class="td-desc">3Dプリンタとレーザーカッターを置いたら、仕事では見せない顔で没頭する社員が集まってきた。ここで新規事業の相談を受け続けた経験が、TRIBUSの土台になった。NHK 魔改造の夜への出場チームも率いた。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>FAB</span>
-            <span>Culture Design</span>
-          </div></td>
-          <td class="td-year">2014–2019</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr class="tr-group"><td colspan="6"><span>自分で作って確かめる</span></td></tr>
-
-        <tr data-href="heiankyo.html" tabindex="0" role="link">
-          <td class="td-num">05</td>
-          <td class="td-thumb"><img loading="lazy" src="images/heiankyo/nijo-robo.jpg" width="1500" height="857" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">千年前の都を、調べて作って歩ける形にする</span>
-            <span class="td-desc">平安京に行ってみたくて、昌泰三年（900）の都を史料と国土地理院の標高データから推定復元し、約3,000人の町の人が暮らすブラウザの箱庭にした。考証の調査ノート28件も公開している。授業での紹介や、漫画・イラストの背景にも使える。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>History</span>
-            <span>3D World</span>
-          </div></td>
-          <td class="td-year">2026–Now</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr data-href="making.html" tabindex="0" role="link">
-          <td class="td-num">06</td>
-          <td class="td-thumb"><img loading="lazy" src="images/making/robot-walk.jpg" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">AIと、つくる速さ</span>
-            <span class="td-desc">生成AIで試作が速くなると、考え方は変わるのか。ペットが手紙を運ぶメッセンジャー、9つの占術を重ねる羅占盤、自分の体のデータを見るダッシュボード、描画ツールやCAD。仕事とは別に、思いついたものを作って確かめている。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>Vibe Coding</span>
-            <span>Prototyping</span>
-          </div></td>
-          <td class="td-year">2025–Now</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr class="tr-group"><td colspan="6"><span>土台にある設計の経験</span></td></tr>
-
-        <tr data-href="enterprise.html" tabindex="0" role="link">
-          <td class="td-num">07</td>
-          <td class="td-thumb"><img loading="lazy" src="images/enterprise/Rsamary.jpg" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">エンタープライズUX設計</span>
-            <span class="td-desc">現場調査から要件定義・画面設計・マニュアル制作まで。4名のデザイナーをディレクションし、複数の業務プロダクトを設計・開発した。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>Enterprise UX</span>
-            <span>Direction</span>
-          </div></td>
-          <td class="td-year">2010–2019</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-        <tr data-href="alpine.html" tabindex="0" role="link">
-          <td class="td-num">08</td>
-          <td class="td-thumb"><img loading="lazy" src="images/alpine-ipod.jpg" width="900" height="506" alt=""></td>
-          <td class="td-main">
-            <span class="td-name">iPod連携 車載UXデザイン開発</span>
-            <span class="td-desc">iPodの曲をカーナビの画面から選べる車載UIのデザインをリードした。画面いっぱいのパタパタ時計も作り、使う人の間で話題になった。</span>
-          </td>
-          <td class="td-tags"><div class="td-tags-inner">
-            <span>UI/UX</span>
-            <span>Product Design</span>
-          </div></td>
-          <td class="td-year">1999–2008</td>
-          <td class="td-arrow">↗</td>
-        </tr>
-
-      </tbody>
-    </table>
-  </section>
-
-  <!-- ─── About + Skills ─── -->
-  <div id="about-skills" style="border-top: 1px solid var(--border);">
-
-    <div class="col">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <span class="section-title">About</span>
-      </div>
-      <div style="display:flex; align-items:center; gap:24px; margin-bottom:36px;">
-        <img src="images/jiko/00001.jpg" alt="Inouchi Ikuo" loading="lazy"
-          style="width:124px; height:124px; border-radius:50%; object-fit:cover; object-position:center top; border:1px solid rgba(24,20,12,.12); flex-shrink:0;">
-        <div>
-          <div style="font-family:Georgia,serif; font-style:italic; font-size:1.4rem; line-height:1.2; margin-bottom:6px;">Inouchi Ikuo</div>
-          <div style="font-size:.875rem; color:var(--muted); line-height:1.6;">
-            Business Designer &amp; Design Consultant<br>
-            多摩美術大学 統合デザイン科 非常勤講師
-          </div>
-        </div>
-      </div>
-
-      <p class="about-text reveal">
-        デザイナーとして約30年、プロダクトから事業・組織まで一貫して現場に携わってきた。現在は外資系クラウド大手でDXアドバイザリーに従事しながら、多摩美術大学でUI/UXを教える。
-      </p>
-      <p class="about-text reveal reveal-delay-1">
-        商品企画・事業企画に携わって感じたのは、最初に考えるべき「ユーザー」がほとんど登場せず、スペックと予算と工数の話が中心になっていることだった。その違和感から新規事業を検討する部署へ移り、検討の進め方をユーザーから始める形に変えていくことを自分の仕事にした。
-      </p>
-      <p class="about-text reveal reveal-delay-1">
-        まず「本当に解くべき問い」を一緒に立てる。デザインと経営の言葉を使い分けながら、現場と経営層が同じ方向を向けるようにする。
-      </p>
-      <dl class="detail-list reveal reveal-delay-2">
-        <dt>Focus</dt>
-        <dd>新規事業創出 · DX支援 · UI/UXデザイン</dd>
-        <dt>Certification</dt>
-        <dd>AWS Certified AI Practitioner</dd>
-        <dt>Language</dt>
-        <dd>Japanese · English</dd>
-      </dl>
-    </div>
-
-    <div class="col">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <span class="section-title">Career</span>
-      </div>
-      <div class="timeline reveal">
-        <div class="tl-item">
-          <div class="tl-year">1997</div>
-          <div class="tl-body">
-            <div class="tl-role">プロダクトデザイナー</div>
-            <div class="tl-place">デザイン会社</div>
-            <div class="tl-desc">精密機器から玩具、カタログ、Webのデザインまで</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-year">1999</div>
-          <div class="tl-body">
-            <div class="tl-role">UIデザイナー → デザイン部課長</div>
-            <div class="tl-place">車載機器メーカー</div>
-            <div class="tl-desc">ユーザーにどう使ってほしいか、どう使われるかに向き合う</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-year">2008</div>
-          <div class="tl-body">
-            <div class="tl-role">UI/UXデザイン → 新規事業開発 → 社内起業プログラムリード</div>
-            <div class="tl-place">精密機器メーカー</div>
-            <div class="tl-desc">現場での課題発見から事業化までをUXの立場で実践し、社内に展開</div>
-          </div>
-        </div>
-        <div class="tl-item tl-current">
-          <div class="tl-year">2022–<br>Now</div>
-          <div class="tl-body">
-            <div class="tl-role">DX Advisory / Design Architect</div>
-            <div class="tl-place">外資系クラウド大手</div>
-            <div class="tl-desc">コンサルタントの立場から企業のDX、事業企画、文化醸成に参画</div>
-            <div class="tl-role" style="margin-top:10px;">非常勤講師</div>
-            <div class="tl-place">多摩美術大学 統合デザイン科</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
+<section class="lead">
+  <div>
+    <h1><span>何かを変えるべきだが、</span><span>それが何かわからない。</span></h1>
+    <p>そんな相談から、現場で解くべき問いを見つけ、試作しながら確かめ、一緒に形にしていきます。</p>
   </div>
+  <div>
+    <img class="lead-sketch" src="images/jiko/scanner_cg1.jpg" width="1062" height="997" alt="工場の現物を3Dで送る、手持ちスキャナーの構想スケッチ">
+  </div>
+</section>
 
-  <!-- ─── Consultations（こんな相談に、こう関わってきた） ─── -->
-  <section id="consult" class="section-wrap">
-    <div class="section-header">
-      <span class="section-num">05</span>
-      <span class="section-title">Consultations</span>
-    </div>
-    <p class="work-statement">何を作るか決まる前の相談に乗ってきた。</p>
-    <table class="consult-table">
-      <thead>
-        <tr><th>こんな相談</th><th>取り組み</th><th>実施例</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="c-ask">何かを変えるべきだが、何をするか決まっていない</td>
-          <td>現場を観察して何を解くかを決め、試作で確かめた</td>
-          <td class="c-ex"><a href="advisory.html">住宅メンテナンス会社<span>アドバイザリー →</span></a></td>
-        </tr>
-        <tr>
-          <td class="c-ask">技術はあるが、使い道が決まっていない</td>
-          <td>使う人の現場を見て、PoC から製品につなげた</td>
-          <td class="c-ex"><a href="poc.html">生産現場のカメラから RDK へ<span>生産現場の PoC →</span></a></td>
-        </tr>
-        <tr>
-          <td class="c-ask">社内で挑戦が生まれない</td>
-          <td>制度と場をつくり、人が引き継げる形にした</td>
-          <td class="c-ex"><a href="tribus.html">TRIBUS<span>社内起業制度 →</span></a><a href="tsukuroom.html">つくる〜む<span>企業内FABスペース →</span></a></td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
+<ul class="works" id="work" aria-label="仕事">
+  <li>
+    <a class="card" href="advisory.html">
+      <span class="ink"><img src="images/thumbs/advisory.jpg" width="600" height="400" alt="ダンボール箱の上に置いた、白い樹脂の試作機"></span>
+      <span class="q">仕事が、どうしても単発で終わる。</span>
+      <span class="n">住宅メンテナンス会社のアドバイザリー</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="poc.html">
+      <span class="ink"><img src="images/thumbs/poc.jpg" width="600" height="400" alt="ヘルメットに小型のディスプレイを取り付けて着けた人"></span>
+      <span class="q">同じように作っているのに、なぜ不良品が出るのか。</span>
+      <span class="n">生産現場のPoCから外販へ</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="tribus.html">
+      <span class="ink"><img src="images/thumbs/tribus.jpg" width="840" height="560" alt="TRIBUS 統合ピッチの会場。スクリーンに向かう聴衆"></span>
+      <span class="q">「うちの社員は、自発性が弱い」</span>
+      <span class="n">社内起業制度 TRIBUS</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="tsukuroom.html">
+      <span class="ink"><img src="images/thumbs/tsukuroom.jpg" width="840" height="560" alt="3Dプリンタで作ったピンク色の試作機"></span>
+      <span class="q">新規事業の検討は、なぜPPTで止まるのか。</span>
+      <span class="n">企業内FABスペース つくる〜む</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="heiankyo.html">
+      <span class="ink"><img src="images/thumbs/heiankyo.jpg" width="840" height="560" alt="二条大路を歩くロボと、町の人の吹き出し。左奥に朱雀門" loading="lazy"></span>
+      <span class="q">千年前の都は、どんな町だったのか。</span>
+      <span class="n">箱庭平安京</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="making.html">
+      <span class="ink"><img src="images/thumbs/making.jpg" width="840" height="560" alt="ペットが部屋で過ごすPetMessengerの画面" loading="lazy"></span>
+      <span class="q">作れるようになると、何が変わるのか。</span>
+      <span class="n">AIと、つくる速さ</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="enterprise.html">
+      <span class="ink"><img src="images/thumbs/enterprise.jpg" width="840" height="560" alt="印刷会社向けワークフロー管理の画面" loading="lazy"></span>
+      <span class="q">ヒアリングでは「不満なし」だった。</span>
+      <span class="n">エンタープライズUX</span>
+    </a>
+  </li>
+  <li>
+    <a class="card" href="alpine.html">
+      <span class="ink"><img src="images/thumbs/alpine.jpg" width="840" height="560" alt="パタパタ時計を表示した車載オーディオ" loading="lazy"></span>
+      <span class="q">「大きな時計が欲しい」とは、誰も言わない。</span>
+      <span class="n">iPod連携の車載UI</span>
+    </a>
+  </li>
+</ul>
 
-  <!-- ─── Contact ─── -->
-  <section id="contact">
-    <div class="contact-inner reveal">
-      <div class="section-header">
-        <span class="section-num">06</span>
-        <span class="section-title">Contact</span>
-      </div>
-      <h2 class="contact-heading">
-        <em>何か変えるべきだけど、</em><br>どうすべきかわからない。
-      </h2>
-      <p class="contact-sub">一緒に考えましょう。</p>
-      <a class="contact-email" href="mailto:number0190@gmail.com">
-        number0190@gmail.com
-        <span>→</span>
-      </a>
-      <div class="contact-links-row">
-        <a class="contact-chip" href="https://www.linkedin.com/in/ikuo-inouchi-0a169934" target="_blank">LinkedIn ↗</a>
-        <a class="contact-chip" href="https://www.amazon.co.jp/dp/B01AXRCDTU" target="_blank">寄稿：メイカーズのエコシステム ↗</a>
-      </div>
-    </div>
-  </section>
+</main>
 
-  </main>
-
-  <!-- ─── Footer ─── -->
-  <footer>
-    <span>© 2026 Inouchi Ikuo</span>
-  </footer>
-
-  <!-- ─── JS ─── -->
-  <script src="js/cursor.js"></script>
-  <script src="js/nav.js"></script>
-  <script src="js/reveal.js"></script>
-  <script src="js/postit.js"></script>
-  <script src="js/main.js"></script>
-  <script>
-    // 端末で「動きを減らす」にしている人には、動画を止めて最初の絵で見せる
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.querySelectorAll('.approach-media video, .hero-collage video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
-    }
-  </script>
+<footer class="site-footer" id="contact">
+  <div>
+    <p>デザイナーとして約30年。車載機器、精密機器のメーカーを経て、いまは外資系クラウド大手でDXアドバイザリーに従事し、多摩美術大学でUI/UXを教えています。</p>
+    <p class="links"><a class="mail" href="mailto:number0190@gmail.com">number0190@gmail.com</a><a href="https://www.linkedin.com/in/ikuo-inouchi-0a169934" target="_blank" rel="noopener">LinkedIn</a><a href="career.html">詳しい経歴</a></p>
+  </div>
+  <div>
+    <span class="ink portrait"><img src="images/jiko/00001.jpg" width="643" height="588" alt="ヘッドマウントディスプレイを着けた井内の3Dスキャン像" loading="lazy"></span>
+  </div>
+</footer>
 
 </body>
 </html>

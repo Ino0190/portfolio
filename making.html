@@ -3,219 +3,172 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/case.css">
+  <title>AIと、つくる速さ — Inouchi Ikuo</title>
   <meta name="description" content="生成AIで試作のコストが下がった。それが本当かは、自分で作ってみないと分からない。仕事とは別に、思いついたものを作り続けている。">
   <meta property="og:title" content="AIと、つくる速さ — Inouchi Ikuo">
   <meta property="og:description" content="生成AIで試作のコストが下がった。それが本当かは、自分で作ってみないと分からない。仕事とは別に、思いついたものを作り続けている。">
   <meta property="og:type" content="website">
-  <title>AIと、つくる速さ — Inouchi Ikuo</title>
+  <meta property="og:url" content="https://ino0190.github.io/portfolio/making.html">
+  <meta property="og:image" content="https://ino0190.github.io/portfolio/images/heiankyo/cadkit.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-<body class="tone-making">
+<body class="page">
 
-  <nav>
-    <a class="nav-logo" href="index.html">Inouchi Ikuo</a>
-    <a class="nav-back" href="index.html">← Back to Portfolio</a>
-  </nav>
+<header class="site-header">
+  <a class="site-name" href="index.html">Inouchi Ikuo</a>
+  <a class="to-list" href="index.html#work">仕事の一覧</a>
+</header>
 
-  <main>
+<main>
 
-  <div class="case-hero-section">
-  <div class="case-hero">
-    <p class="case-eyebrow">Selected Work — 06</p>
-    <h1 class="case-title">AIと、つくる速さ<br>手を動かして、確かめる</h1>
-    <p class="case-subtitle">生成AIで試作のコストが下がった、と言われる。それが本当かは、自分で作ってみないと分からない。デザインツールを開かず、コードを書く前提で、思いついたものを作り続けている。</p>
-    <dl class="case-meta">
-      <div class="case-meta-item">
-        <dt>Period</dt>
-        <dd>2025 – Now</dd>
+  <section class="lead">
+    <div>
+      <h1>作れるようになると、何が変わるのか。</h1>
+      <p class="lead-name">AIと、つくる速さ。手を動かして、確かめる</p>
+      <p>生成AIで試作のコストが下がった、と言われる。それが本当かは、自分で作ってみないと分からない。デザインツールを開かず、コードを書く前提で、思いついたものを作り続けている。</p>
+      <dl class="facts">
+        <div><dt>期間</dt><dd>2025 – Now</dd></div>
+        <div><dt>役割</dt><dd>ひとりで企画・設計・実装</dd></div>
+        <div><dt>領域</dt><dd>Vibe Coding / 3D / Web</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <img src="images/heiankyo/cadkit.jpg" width="1600" height="1000" alt="CadKitの編集画面。中央にブリキのロボ、左に操作の履歴、右に押し出しや回転体の設定">
+      <figcaption>CadKit でブリキのロボを組んでいるところ。左に操作の履歴が並ぶ</figcaption>
+    </figure>
+  </section>
+
+  <section class="part">
+    <div class="part-body">
+      <p>デザイナーとして30年近く、絵は描けてもコードは書けなかった。作りたいものがあっても、誰かに頼むか、諦めるかだった。2025年、生成AIと一緒にコードを書くようになって、その前提が崩れた。思いついた夜に動くものができる。</p>
+      <p>ただ、「速く作れる」だけなら道具の話で終わる。知りたかったのは、作る速さが上がると<strong>考え方が変わるのか</strong>ということだった。それを確かめるために、仕事とは関係のないものを、思いついた順に作っている。</p>
+    </div>
+  </section>
+
+  <section class="part">
+    <div class="part-head">
+      <h2>1997年の、あの気持ちをもう一度。</h2>
+      <p class="part-name">PetMessenger</p>
+    </div>
+    <div class="part-body">
+      <p>ポストペットに癒された記憶がある。メールを運ぶペットが部屋で勝手に動いていて、それを見ているだけで嬉しかった。あの気持ちは、どこから来ていたのか。Three.jsで3Dの部屋とペットを作り、Firebaseでメッセージを運ばせて、自分で確かめてみた。</p>
+      <p>作ってみて、嬉しかったのはペットが<strong>「勝手に動いている」こと</strong>だと分かった。おやつをやる、なでる、ボールを投げる、といった操作はどれも副次的で、放っておくと窓を見に行ったり、ラグで腹這いになったり、伸びをする。それを横目で見ている時間が、あの気持ちだった。</p>
+      <figure><img loading="lazy" src="images/making/petmessenger.png" alt="PetMessenger ミハルの部屋"><figcaption>ミハルの部屋。放っておくと、窓を見に行ったり、ラグで寝転んだりする。それを横目で見ている時間が、あの気持ちだった</figcaption></figure>
+      <div class="pair text">
+      <div><h3>確かめ方</h3>
+      <p>自分が1997年のユーザーだったので、自分で1週間使った。何をしているときに嬉しいかをメモした。</p>
       </div>
-      <div class="case-meta-item">
-        <dt>Role</dt>
-        <dd>ひとりで企画・設計・実装</dd>
+      <div><h3>分かったこと</h3>
+      <p>「勝手に生きている」感じが嬉しい。機能を足すほど、その感じは薄れた。</p>
       </div>
-      <div class="case-meta-item">
-        <dt>Domain</dt>
-        <dd>Vibe Coding / 3D / Web</dd>
       </div>
-    </dl>
-  </div>
-  </div>
-
-  <div class="case-body">
-
-    <p class="section-label">Background</p>
-    <h2>作れるようになると、何が変わるのか。</h2>
-    <p>
-      デザイナーとして30年近く、絵は描けてもコードは書けなかった。作りたいものがあっても、誰かに頼むか、諦めるかだった。2025年、生成AIと一緒にコードを書くようになって、その前提が崩れた。思いついた夜に動くものができる。
-    </p>
-    <p>
-      ただ、「速く作れる」だけなら道具の話で終わる。知りたかったのは、作る速さが上がると<strong>考え方が変わるのか</strong>ということだった。それを確かめるために、仕事とは関係のないものを、思いついた順に作っている。
-    </p>
-
-    <hr class="divider">
-
-    <p class="section-label">Work 01 — PetMessenger</p>
-    <h2>1997年の、あの気持ちをもう一度。</h2>
-    <p>
-      ポストペットに癒された記憶がある。メールを運ぶペットが部屋で勝手に動いていて、それを見ているだけで嬉しかった。あの気持ちは、どこから来ていたのか。Three.jsで3Dの部屋とペットを作り、Firebaseでメッセージを運ばせて、自分で確かめてみた。
-    </p>
-    <p>
-      作ってみて、嬉しかったのはペットが<strong>「勝手に動いている」こと</strong>だと分かった。おやつをやる、なでる、ボールを投げる、といった操作はどれも副次的で、放っておくと窓を見に行ったり、ラグで腹這いになったり、伸びをする。それを横目で見ている時間が、あの気持ちだった。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/making/petmessenger.png" alt="PetMessenger ミハルの部屋">
-      <div class="case-photo-caption">ミハルの部屋。放っておくと、窓を見に行ったり、ラグで寝転んだりする。それを横目で見ている時間が、あの気持ちだった</div>
+      <p><a href="https://ino0190.github.io/PetMessenger/" target="_blank" rel="noopener">PetMessengerを開く</a></p>
     </div>
+  </section>
 
-    <div class="insight-grid">
-      <div class="insight-item">
-        <div class="insight-label">確かめ方</div>
-        <p class="insight-text">自分が1997年のユーザーだったので、自分で1週間使った。何をしているときに嬉しいかをメモした。</p>
+  <section class="part">
+    <div class="part-head">
+      <h2>9つの占いを重ねると、矛盾が出る。</h2>
+      <p class="part-name">羅占盤</p>
+    </div>
+    <div class="part-body">
+      <p>西洋占星術、四柱推命、紫微斗数、算命学、数秘術、九星気学、マヤ暦、宿曜、インド占星術。生年月日を入れると9つの占術を同時に計算し、結果を重ねる。狙いは、<strong>占術同士の矛盾</strong>を見せることだった。「リーダーなのに孤独。楽観的なのに慎重」。ひとつの占術では説明できない食い違いが、その人らしさとして残る。</p>
+      <p>作ってから最初に困ったのは、結果が長すぎて読まれないことだった。矛盾のまとめ、タグライン、性格、生き方、物語、処方箋、人格の6層、相性。全部が同じ強さで縦に積まれていた。情報は減らさず、<strong>最初に何を見せるか</strong>を決めただけで、読まれ方が変わった。</p>
+      <figure><img loading="lazy" src="images/making/rasenban.png" alt="羅占盤 トップ画面"><figcaption>羅占盤のトップ画面。左で生年月日、右で易経・タロットを見る</figcaption></figure>
+      <div class="pair text">
+      <div><h3>確かめ方</h3>
+      <p>何人かの生年月日で結果を出し、「要するにあなたは」の1行が本人に当たるかを聞いた。当たらない組み合わせを直した。</p>
       </div>
-      <div class="insight-item">
-        <div class="insight-label">分かったこと</div>
-        <p class="insight-text">「勝手に生きている」感じが嬉しい。機能を足すほど、その感じは薄れた。</p>
+      <div><h3>分かったこと</h3>
+      <p>密度は高くていい。ただし優先順位が無いと、密度はただの長さになる。</p>
       </div>
-    </div>
-    <p><a class="artifact-link" href="https://ino0190.github.io/PetMessenger/" target="_blank" rel="noopener">PetMessengerを開く ↗</a></p>
-
-    <hr class="divider">
-
-    <p class="section-label">Work 02 — 羅占盤</p>
-    <h2>9つの占いを重ねると、矛盾が出る。</h2>
-    <p>
-      西洋占星術、四柱推命、紫微斗数、算命学、数秘術、九星気学、マヤ暦、宿曜、インド占星術。生年月日を入れると9つの占術を同時に計算し、結果を重ねる。狙いは、<strong>占術同士の矛盾</strong>を見せることだった。「リーダーなのに孤独。楽観的なのに慎重」。ひとつの占術では説明できない食い違いが、その人らしさとして残る。
-    </p>
-    <p>
-      作ってから最初に困ったのは、結果が長すぎて読まれないことだった。矛盾のまとめ、タグライン、性格、生き方、物語、処方箋、人格の6層、相性。全部が同じ強さで縦に積まれていた。情報は減らさず、<strong>最初に何を見せるか</strong>を決めただけで、読まれ方が変わった。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/making/rasenban.png" alt="羅占盤 トップ画面">
-      <div class="case-photo-caption">羅占盤のトップ画面。左で生年月日、右で易経・タロットを見る</div>
-    </div>
-
-    <div class="insight-grid">
-      <div class="insight-item">
-        <div class="insight-label">確かめ方</div>
-        <p class="insight-text">何人かの生年月日で結果を出し、「要するにあなたは」の1行が本人に当たるかを聞いた。当たらない組み合わせを直した。</p>
       </div>
-      <div class="insight-item">
-        <div class="insight-label">分かったこと</div>
-        <p class="insight-text">密度は高くていい。ただし優先順位が無いと、密度はただの長さになる。</p>
-      </div>
+      <p><a href="https://ino0190.github.io/meiban9/" target="_blank" rel="noopener">羅占盤を開く</a></p>
     </div>
-    <p><a class="artifact-link" href="https://ino0190.github.io/meiban9/" target="_blank" rel="noopener">羅占盤を開く ↗</a></p>
+  </section>
 
-    <hr class="divider">
-
-    <p class="section-label">Work 03 — Training Dashboard</p>
-    <h2>自分の体のデータで試す。</h2>
-    <p>
-      パーソナルトレーニングの記録をグラフにして見るダッシュボード。概要・体型分析・ベンチマーク比較・目標達成予測・食事分析の5タブで、CSVを入れると更新される。データがあると何が言えるのか、自分の体を使って確かめている。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/making/gym-dashboard.jpg" width="1440" height="900" alt="Training Dashboard の概要タブ。体重・BMI・ベンチプレスとスクワットの最大重量、重量と体重の推移のグラフ">
-      <div class="case-photo-caption">Training Dashboard の概要タブ。重量と体重の推移を、緑の単色の画面で見る</div>
+  <section class="part">
+    <div class="part-head">
+      <h2>自分の体のデータで試す。</h2>
+      <p class="part-name">Training Dashboard</p>
     </div>
-    <p><a class="artifact-link" href="https://ino0190.github.io/gym-dashboard/" target="_blank" rel="noopener">Training Dashboardを開く ↗</a></p>
-
-    <hr class="divider">
-
-    <p class="section-label">Work 04 — KITT</p>
-    <h2>デザインツールを一度も開かずに作る。</h2>
-    <p>
-      PhotoshopもIllustratorも開かず、UIデザインを一切せずにどこまで作れるか。1980年代のドラマ「ナイトライダー」の車載ダッシュボードをモチーフにしたWebラジオ。Web Audio APIの音声ビジュアライザー、CRT風のグロー。ここまで作れるなら、コードを書く前提でデザインしてもいいと思っている。
-    </p>
-
-    <div class="case-photo case-photo-dark case-photo-fit">
-      <img loading="lazy" src="images/making/kitt.jpg" width="599" height="883" alt="KITT Dashboard Radio。赤い音声バーの左右に、黄・赤・青のボタンが並ぶ黒いパネル">
-      <div class="case-photo-caption">KITT Dashboard Radio。中央の赤いバーが音声に合わせて光る。画像はすべてコードで描いている</div>
+    <div class="part-body">
+      <p>パーソナルトレーニングの記録をグラフにして見るダッシュボード。概要・体型分析・ベンチマーク比較・目標達成予測・食事分析の5タブで、CSVを入れると更新される。データがあると何が言えるのか、自分の体を使って確かめている。</p>
+      <figure><img loading="lazy" src="images/making/gym-dashboard.jpg" width="1440" height="900" alt="Training Dashboard の概要タブ。体重・BMI・ベンチプレスとスクワットの最大重量、重量と体重の推移のグラフ"><figcaption>Training Dashboard の概要タブ。重量と体重の推移を、緑の単色の画面で見る</figcaption></figure>
+      <p><a href="https://ino0190.github.io/gym-dashboard/" target="_blank" rel="noopener">Training Dashboardを開く</a></p>
     </div>
-    <p><a class="artifact-link" href="https://ino0190.github.io/KITT/" target="_blank" rel="noopener">KITT Dashboard Radioを開く ↗</a></p>
+  </section>
 
-    <hr class="divider">
-
-    <p class="section-label" id="work05">Work 05 — SlideKit・BezierKit・CadKit ほか</p>
-    <h2>仕事で足りない道具を、AIと作る。</h2>
-    <p>
-      日々の仕事では、初めての業種でも、ネットを検索してキャッチアップしてきた。今はそれに加えて、AIと話しながら調べたり、アイデアを考えたりして、足りない視点を補っている。
-    </p>
-    <p>
-      その結果はmdファイルに残る。これをそのままスライドにできたらと思って、SlideKitを作った。スライドに図解を載せたくなって、BezierKitやPictureKitを作った。どれもAIが操作できるので、AIと一緒に仕事を進められる。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/making/slidekit.jpg" width="1400" height="875" alt="SlideKitの編集画面。左にページの一覧、中央に「AI時代のデザイナーの価値」のスライド、右に文字・図形・画像・表などのボタン。選んだ文字の枠に位置の数字が出ている">
-      <div class="case-photo-caption">SlideKit の編集画面。文字や図形を選ぶと位置と余白が数字で出て、ブラウザの上でそのまま直せる</div>
+  <section class="part">
+    <div class="part-head">
+      <h2>デザインツールを一度も開かずに作る。</h2>
+      <p class="part-name">KITT</p>
     </div>
-    <p>
-      使っていくと、文字やレイアウトをブラウザ上ですぐ修正できて、AIに指示も出せるのは良かった一方、今度は情報の見せ方に課題を感じた。そこで、いろいろなグラフが作れるDashboardKitや、CadKitを足していった。
-    </p>
-    <p>
-      ニーズに合わせて、まずアイデアを動く形にする。そうすると次の課題やニーズが見つかって、また改良できる。アイデアを探すときには、この進め方が役に立つと思っている。
-    </p>
-    <p>
-      BezierKitは、スライドに図解を載せたくて、イラストレーターのようなものをAIで作れないか試したもの。操作の履歴を再生すると、図ができていく順番がそのまま見える。
-    </p>
-
-    <div class="case-photo">
-      <video class="loop-video" src="images/making/bezierkit.mp4" poster="images/making/bezierkit.jpg" width="1280" height="808" autoplay muted loop playsinline preload="metadata" aria-label="BezierKitで、三角形からコッホ曲線の雪の結晶を描いていく操作を再生している画面"></video>
-      <div class="case-photo-caption">BezierKit。三角形からコッホ曲線の雪の結晶を描いた操作を、履歴から再生している</div>
+    <div class="part-body">
+      <p>PhotoshopもIllustratorも開かず、UIデザインを一切せずにどこまで作れるか。1980年代のドラマ「ナイトライダー」の車載ダッシュボードをモチーフにしたWebラジオ。Web Audio APIの音声ビジュアライザー、CRT風のグロー。ここまで作れるなら、コードを書く前提でデザインしてもいいと思っている。</p>
+      <figure class="narrow"><img loading="lazy" src="images/making/kitt.jpg" width="599" height="883" alt="KITT Dashboard Radio。赤い音声バーの左右に、黄・赤・青のボタンが並ぶ黒いパネル"><figcaption>KITT Dashboard Radio。中央の赤いバーが音声に合わせて光る。画像はすべてコードで描いている</figcaption></figure>
+      <p><a href="https://ino0190.github.io/KITT/" target="_blank" rel="noopener">KITT Dashboard Radioを開く</a></p>
     </div>
+  </section>
 
-    <p>
-      BezierKitで線が描けたので、それを押し出せばCADになるのでは、と試しにCadKitを作った。結構それっぽくなって、昔使っていたSolidWorksなどの初歩的なことはできる様になった。CadKitでブリキのロボをモデリングしたら、そのロボを動かせるのでは、と思って動かしてみた。このロボは、平安京の町を歩く「鉄の童」になっている。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/heiankyo/cadkit.jpg" width="1600" height="1000" alt="CadKitの編集画面。中央にブリキのロボ、左に操作の履歴、右に押し出しや回転体の設定">
-      <div class="case-photo-caption">CadKit でブリキのロボを組んでいるところ。左に操作の履歴が並ぶ</div>
+  <section class="part">
+    <div class="part-head">
+      <h2 id="work05">仕事で足りない道具を、AIと作る。</h2>
+      <p class="part-name">SlideKit・BezierKit・CadKit ほか</p>
     </div>
-
-    <div class="case-photo case-photo-fit">
-      <video class="loop-video" src="images/making/robot-walk.mp4" poster="images/making/robot-walk.jpg" width="520" height="532" autoplay muted loop playsinline preload="metadata" aria-label="CadKitで組んだブリキのロボが、その場で一回りして背中のねじを見せる"></video>
-      <div class="case-photo-caption">CadKitで動きを付けたものを、動くイラストのように描き出せる様にした。</div>
+    <div class="part-body">
+      <p>日々の仕事では、初めての業種でも、ネットを検索してキャッチアップしてきた。今はそれに加えて、AIと話しながら調べたり、アイデアを考えたりして、足りない視点を補っている。</p>
+      <p>その結果はmdファイルに残る。これをそのままスライドにできたらと思って、SlideKitを作った。スライドに図解を載せたくなって、BezierKitやPictureKitを作った。どれもAIが操作できるので、AIと一緒に仕事を進められる。</p>
+      <figure><img loading="lazy" src="images/making/slidekit.jpg" width="1400" height="875" alt="SlideKitの編集画面。左にページの一覧、中央に「AI時代のデザイナーの価値」のスライド、右に文字・図形・画像・表などのボタン。選んだ文字の枠に位置の数字が出ている"><figcaption>SlideKit の編集画面。文字や図形を選ぶと位置と余白が数字で出て、ブラウザの上でそのまま直せる</figcaption></figure>
+      <p>使っていくと、文字やレイアウトをブラウザ上ですぐ修正できて、AIに指示も出せるのは良かった一方、今度は情報の見せ方に課題を感じた。そこで、いろいろなグラフが作れるDashboardKitや、CadKitを足していった。</p>
+      <p>ニーズに合わせて、まずアイデアを動く形にする。そうすると次の課題やニーズが見つかって、また改良できる。アイデアを探すときには、この進め方が役に立つと思っている。</p>
+      <p>BezierKitは、スライドに図解を載せたくて、イラストレーターのようなものをAIで作れないか試したもの。操作の履歴を再生すると、図ができていく順番がそのまま見える。</p>
+      <figure><video class="loop-video" src="images/making/bezierkit.mp4" poster="images/making/bezierkit.jpg" width="1280" height="808" autoplay muted loop playsinline preload="metadata" aria-label="BezierKitで、三角形からコッホ曲線の雪の結晶を描いていく操作を再生している画面"></video><figcaption>BezierKit。三角形からコッホ曲線の雪の結晶を描いた操作を、履歴から再生している</figcaption></figure>
+      <p>BezierKitで線が描けたので、それを押し出せばCADになるのでは、と試しにCadKitを作った。結構それっぽくなって、昔使っていたSolidWorksなどの初歩的なことはできる様になった。CadKitでブリキのロボをモデリングしたら、そのロボを動かせるのでは、と思って動かしてみた。このロボは、平安京の町を歩く「鉄の童」になっている。</p>
+      <figure class="narrow"><video class="loop-video" src="images/making/robot-walk.mp4" poster="images/making/robot-walk.jpg" width="520" height="532" autoplay muted loop playsinline preload="metadata" aria-label="CadKitで組んだブリキのロボが、その場で一回りして背中のねじを見せる"></video><figcaption>CadKitで動きを付けたものを、動くイラストのように描き出せる様にした。</figcaption></figure>
+      <p>イラストレーターのようなものが作れるなら、画像の道具はどうか、とRAW現像ツールも試した。RICOH GR III のRAWを開いて、露出や色温度の補正、範囲や色で選んだ所だけの補正、スポット修復までできる。</p>
+      <figure><img loading="lazy" src="images/making/rawkit.jpg" width="1600" height="841" alt="RAW現像ツールの画面。中央に天空の鳥居の写真、左に撮影情報、右にヒストグラムと補正の設定"><figcaption>RAW現像ツール。GR III で撮った天空の鳥居のRAWを開いたところ</figcaption></figure>
+      <p><a href="heiankyo.html">ロボが歩く平安京のページを見る</a></p>
     </div>
+  </section>
 
-    <p>
-      イラストレーターのようなものが作れるなら、画像の道具はどうか、とRAW現像ツールも試した。RICOH GR III のRAWを開いて、露出や色温度の補正、範囲や色で選んだ所だけの補正、スポット修復までできる。
-    </p>
-
-    <div class="case-photo">
-      <img loading="lazy" src="images/making/rawkit.jpg" width="1600" height="841" alt="RAW現像ツールの画面。中央に天空の鳥居の写真、左に撮影情報、右にヒストグラムと補正の設定">
-      <div class="case-photo-caption">RAW現像ツール。GR III で撮った天空の鳥居のRAWを開いたところ</div>
+  <section class="part">
+    <div class="part-head">
+      <h2>本格的に開発する前に、ちょっと動くものがあるとわかることがある。</h2>
     </div>
-    <p><a class="artifact-link" href="heiankyo.html">ロボが歩く平安京のページを見る →</a></p>
+    <div class="part-body">
+      <p>ここまで作って分かったのは、想像したアイデアをAIで一度可視化してしまうと、<strong>本格的に開発する前に、それが必要なのか不要なのかが見える</strong>ということだった。以前は作る前に考え切るしかなく、作ってから「違った」と分かることが多かった。PetMessengerで機能を足すほど嬉しさが薄れたことも、羅占盤の結果が長すぎたことも、全部一度形にしてから分かった。</p>
+      <p>試作は、作るかどうかを決めるための道具にもなった。授業で学生に「まず空想で書いて、確かめて置き換えていこう」と言えるのは、自分が毎週これをやっているからだ。</p>
+    </div>
+  </section>
 
-    <hr class="divider">
+  <section class="part" aria-label="次の仕事">
+    <div class="part-head">
+      <h2>次の仕事</h2>
+      <p class="part-name"><a href="index.html#work">仕事の一覧へ</a></p>
+    </div>
+    <div class="part-body narrow">
+      <a class="card" href="enterprise.html">
+        <span class="ink"><img src="images/thumbs/enterprise.jpg" width="840" height="560" alt="印刷会社向けワークフロー管理の画面" loading="lazy"></span>
+        <span class="q">ヒアリングでは「不満なし」だった。</span>
+        <span class="n">エンタープライズUX</span>
+      </a>
+    </div>
+  </section>
 
-    <p class="section-label">What This Showed</p>
-    <h2>本格的に開発する前に、ちょっと動くものがあるとわかることがある。</h2>
-    <p>
-      ここまで作って分かったのは、想像したアイデアをAIで一度可視化してしまうと、<strong>本格的に開発する前に、それが必要なのか不要なのかが見える</strong>ということだった。以前は作る前に考え切るしかなく、作ってから「違った」と分かることが多かった。PetMessengerで機能を足すほど嬉しさが薄れたことも、羅占盤の結果が長すぎたことも、全部一度形にしてから分かった。
-    </p>
-    <p>
-      試作は、作るかどうかを決めるための道具にもなった。授業で学生に「まず空想で書いて、確かめて置き換えていこう」と言えるのは、自分が毎週これをやっているからだ。
-    </p>
+</main>
 
-  </div>
-
-  </main>
-  <div class="back-section">
-    <a class="back-link" href="index.html">← Selected Work に戻る</a>
-    <a class="back-project" href="enterprise.html">Next: エンタープライズUX設計 →</a>
-  </div>
-
-  <script>
+<script>
     // 端末で「動きを減らす」にしている人には、動画を止めて最初の絵で見せる
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.querySelectorAll('video.loop-video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
     }
   </script>
+
 </body>
 </html>
