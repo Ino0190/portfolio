@@ -85,6 +85,8 @@ a.site-name { text-decoration: none; }
 }
 .site-footer.flush { padding-top: 0; }
 .site-footer p { max-width: 30em; }
+.person { display: flex; align-items: flex-end; gap: var(--gap); }
+.person .portrait { flex: none; }
 .links { display: flex; flex-wrap: wrap; gap: 0 clamp(18px, 2vw, 28px); margin-top: 12px; line-height: 44px; }
 .links .mail { font-weight: 500; }
 
