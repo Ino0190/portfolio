@@ -5,7 +5,7 @@
    ・トップの写真は青1色、作品ページの写真はカラー
    ・線・枠・影・丸角は使わない。まとまりは余白で分ける
    ・本文は14px未満にしない
-   ・このファイルを直したら、全ページの site.css?v=5 の数字を1つ上げる（古い見た目が残るのを防ぐ）
+   ・このファイルを直したら、全ページの site.css?v=6 の数字を1つ上げる（古い見た目が残るのを防ぐ）
    ══════════════════════════════════════ */
 
 :root {
@@ -159,6 +159,33 @@ figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
 /* 年表 */
 .years { display: grid; gap: 20px; }
 .years > li { display: grid; grid-template-columns: 64px 1fr; }
+
+/* ジャーニーマップ（広い画面は7列の表、狭い画面は縦に並べる） */
+.journey { display: grid; gap: clamp(48px, 6vw, 64px) var(--gap); padding-bottom: var(--part); }
+.journey img { aspect-ratio: 3 / 2; object-fit: cover; }
+.journey h2 { margin-top: 0; }
+.journey h2 span { display: block; font-size: 14px; font-weight: 400; }
+.journey dl { margin: 0; display: grid; grid-template-columns: 5em 1fr; gap: 10px 0; }
+@media (min-width: 701px) and (max-width: 1199px) {
+  .journey > li { display: grid; grid-template-columns: 1fr 2fr; grid-template-rows: auto 1fr; gap: 12px var(--gap); }
+  .journey .ink { grid-row: span 2; align-self: start; }
+}
+@media (max-width: 700px) {
+  .journey h2 { margin: 14px 0 10px; }
+}
+@media (min-width: 1200px) {
+  .journey { grid-template-columns: 4em repeat(7, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); gap: 20px 18px; font-size: 14px; line-height: 1.75; }
+  .journey > li { display: grid; grid-row: 1 / span 6; grid-template-rows: subgrid; position: relative; }
+  .journey dl { display: contents; }
+  .journey dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .journey > :first-child { grid-column: 1 / span 2; grid-template-columns: subgrid; }
+  .journey > :first-child > .ink, .journey > :first-child > h2, .journey > :first-child dd { grid-column: 2; }
+  .journey > :first-child dt { position: static; width: auto; height: auto; clip-path: none; grid-column: 1; }
+  .journey > :first-child dt:nth-of-type(1), .journey > :first-child dd:nth-of-type(1) { grid-row: 3; }
+  .journey > :first-child dt:nth-of-type(2), .journey > :first-child dd:nth-of-type(2) { grid-row: 4; }
+  .journey > :first-child dt:nth-of-type(3), .journey > :first-child dd:nth-of-type(3) { grid-row: 5; }
+  .journey > :first-child dt:nth-of-type(4), .journey > :first-child dd:nth-of-type(4) { grid-row: 6; }
+}
 
 /* ── スマホ ── */
 @media (max-width: 700px) {
