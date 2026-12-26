@@ -5,7 +5,7 @@
    ・トップの写真は青1色、作品ページの写真はカラー
    ・線・枠・影・丸角は使わない。まとまりは余白で分ける
    ・本文は14px未満にしない
-   ・このファイルを直したら、全ページの site.css?v=2 の数字を1つ上げる（古い見た目が残るのを防ぐ）
+   ・このファイルを直したら、全ページの site.css?v=3 の数字を1つ上げる（古い見た目が残るのを防ぐ）
    ══════════════════════════════════════ */
 
 :root {
@@ -85,6 +85,7 @@ a.site-name { text-decoration: none; }
   display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 28px var(--gap);
 }
 .site-footer.flush { padding-top: 0; }
+.page .site-footer { font-size: clamp(14px, 1.05vw, 15px); line-height: 1.8; }
 .site-footer p { max-width: 30em; }
 .person { display: flex; align-items: flex-end; gap: var(--gap); }
 .person .portrait { flex: none; }
@@ -134,7 +135,8 @@ figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
 .steps > li { counter-increment: step; display: grid; grid-template-columns: 28px 1fr; }
 .steps > li::before { content: counter(step); }
 .steps.with-image > li { grid-template-columns: 28px 150px 1fr; column-gap: 0; }
-.steps.with-image img { width: 130px; height: 87px; object-fit: cover; }
+.steps.with-image .ink { width: 130px; height: 87px; }
+.steps.with-image img { height: 100%; object-fit: cover; }
 
 /* 順番のないもの */
 .points { display: grid; gap: 20px; }
@@ -157,7 +159,7 @@ figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
   .wide { margin-top: 12px; }
   .pair.text { grid-template-columns: 1fr; gap: 18px; }
   .steps.with-image > li { grid-template-columns: 28px 1fr; row-gap: 8px; }
-  .steps.with-image img { width: 150px; height: 100px; }
+  .steps.with-image .ink { width: 150px; height: 100px; }
   .steps.with-image > li > div { grid-column: 2; }
   .numbers { grid-template-columns: 1fr; gap: 12px; }
   .numbers > div { display: grid; grid-template-columns: 104px 1fr; align-items: baseline; }
