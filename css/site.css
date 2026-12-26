@@ -5,7 +5,7 @@
    ・トップの写真は青1色、作品ページの写真はカラー
    ・線・枠・影・丸角は使わない。まとまりは余白で分ける
    ・本文は14px未満にしない
-   ・このファイルを直したら、全ページの site.css?v=6 の数字を1つ上げる（古い見た目が残るのを防ぐ）
+   ・このファイルを直したら、全ページの site.css?v=7 の数字を1つ上げる（古い見た目が残るのを防ぐ）
    ══════════════════════════════════════ */
 
 :root {
@@ -56,7 +56,6 @@ a.site-name { text-decoration: none; }
 }
 .lead h1 + p { margin-top: clamp(14px, 1.5vw, 22px); }
 .lead p { max-width: 30em; }
-.lead-sketch { width: 72%; max-width: 460px; }
 
 /* ── 青1色の写真 ── */
 .ink { display: block; position: relative; }
@@ -104,14 +103,14 @@ a.site-name { text-decoration: none; }
 .facts { margin-top: 24px; display: grid; grid-template-columns: max-content 1fr; gap: 2px 20px; }
 .facts > div { display: contents; }
 
-/* 最初の話 → 本当の課題 → 要件 */
+/* 最初の話 → 本当の課題 → 要件 → 結果 */
 .shift {
   margin: 0; padding-bottom: var(--part);
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px var(--gap);
 }
-.shift > :last-child { grid-column: span 2; }
 .shift dt { margin-bottom: 4px; }
 .shift dd { font-weight: 500; max-width: 28em; }
+@media (max-width: 1000px) { .shift { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 .part {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px var(--gap);
@@ -193,7 +192,6 @@ figcaption { margin-top: 8px; font-size: 14px; line-height: 1.7; }
   .part-body { grid-column: 1; }
   .part { row-gap: 14px; }
   .shift { grid-template-columns: minmax(0, 1fr); }
-  .shift > :last-child { grid-column: auto; }
   .wide { margin-top: 12px; }
   .pair.text { grid-template-columns: 1fr; gap: 18px; }
   .steps.with-image > li { grid-template-columns: 28px 1fr; row-gap: 8px; }
